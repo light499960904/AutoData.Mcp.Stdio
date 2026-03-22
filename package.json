@@ -1,0 +1,16 @@
+{
+  "name": "autodata-mcp-stdio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "STDIO MCP server for querying AutoData report tasks",
+  "scripts": {
+    "start": "node src/index.js",
+    "check": "node --check src/index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.17.4",
+    "dotenv": "^16.4.5",
+    "zod": "^3.23.8"
+  }
+}
